@@ -1,7 +1,7 @@
 {
   "domain": "maytronics_dolphin",
   "name": "Maytronics Dolphin (BLE)",
-  "codeowners": ["@randrcomputers"],
+  "codeowners": ["@randrcomputers", "@jbyoll"],
   "config_flow": true,
   "dependencies": ["bluetooth"],
   "bluetooth": [
@@ -9,10 +9,10 @@
       "service_uuid": "0000fff0-0000-1000-8000-00805f9b34fb"
     }
   ],
-  "documentation": "https://github.com/randrcomputers/ha-maytronics-dolphin",
+  "documentation": "https://github.com/jbyoll/ha-maytronics-dolphin",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/randrcomputers/ha-maytronics-dolphin/issues",
+  "issue_tracker": "https://github.com/jbyoll/ha-maytronics-dolphin/issues",
   "requirements": ["bleak-retry-connector>=3.0.0"],
-  "version": "1.17.6"
+  "version": "1.17.6.1"
 }
